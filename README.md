@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/joyson-david7/leetcodeproblems/tree/master/0062-unique-paths) |
 | [0168-excel-sheet-column-title](https://github.com/joyson-david7/leetcodeproblems/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/joyson-david7/leetcodeproblems/tree/master/0171-excel-sheet-column-number) |
 | [0367-valid-perfect-square](https://github.com/joyson-david7/leetcodeproblems/tree/master/0367-valid-perfect-square) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/joyson-david7/leetcodeproblems/tree/master/0022-generate-parentheses) |
 | [0042-trapping-rain-water](https://github.com/joyson-david7/leetcodeproblems/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0053-maximum-subarray) |
+| [0062-unique-paths](https://github.com/joyson-david7/leetcodeproblems/tree/master/0062-unique-paths) |
 | [0072-edit-distance](https://github.com/joyson-david7/leetcodeproblems/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0152-maximum-product-subarray) |
 | [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
@@ -363,4 +365,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/joyson-david7/leetcodeproblems/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
