@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/joyson-david7/leetcodeproblems/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/joyson-david7/leetcodeproblems/tree/master/0304-range-sum-query-2d-immutable) |
+| [0322-coin-change](https://github.com/joyson-david7/leetcodeproblems/tree/master/0322-coin-change) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/joyson-david7/leetcodeproblems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0575-distribute-candies](https://github.com/joyson-david7/leetcodeproblems/tree/master/0575-distribute-candies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/joyson-david7/leetcodeproblems/tree/master/0628-maximum-product-of-three-numbers) |
@@ -231,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/joyson-david7/leetcodeproblems/tree/master/0198-house-robber) |
 | [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
+| [0322-coin-change](https://github.com/joyson-david7/leetcodeproblems/tree/master/0322-coin-change) |
 | [0509-fibonacci-number](https://github.com/joyson-david7/leetcodeproblems/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/1143-longest-common-subsequence) |
@@ -371,4 +373,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/joyson-david7/leetcodeproblems/tree/master/0062-unique-paths) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/joyson-david7/leetcodeproblems/tree/master/0322-coin-change) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/joyson-david7/leetcodeproblems/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/joyson-david7/leetcodeproblems/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
