@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0152-maximum-product-subarray) |
 | [0209-minimum-size-subarray-sum](https://github.com/joyson-david7/leetcodeproblems/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/joyson-david7/leetcodeproblems/tree/master/0238-product-of-array-except-self) |
+| [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
 | [0303-range-sum-query-immutable](https://github.com/joyson-david7/leetcodeproblems/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/joyson-david7/leetcodeproblems/tree/master/0304-range-sum-query-2d-immutable) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/joyson-david7/leetcodeproblems/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/joyson-david7/leetcodeproblems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0209-minimum-size-subarray-sum](https://github.com/joyson-david7/leetcodeproblems/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/joyson-david7/leetcodeproblems/tree/master/0278-first-bad-version) |
+| [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
 | [0367-valid-perfect-square](https://github.com/joyson-david7/leetcodeproblems/tree/master/0367-valid-perfect-square) |
 | [0633-sum-of-square-numbers](https://github.com/joyson-david7/leetcodeproblems/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/joyson-david7/leetcodeproblems/tree/master/0704-binary-search) |
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0053-maximum-subarray) |
 | [0072-edit-distance](https://github.com/joyson-david7/leetcodeproblems/tree/master/0072-edit-distance) |
 | [0152-maximum-product-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0152-maximum-product-subarray) |
+| [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
 | [0509-fibonacci-number](https://github.com/joyson-david7/leetcodeproblems/tree/master/0509-fibonacci-number) |
 | [0918-maximum-sum-circular-subarray](https://github.com/joyson-david7/leetcodeproblems/tree/master/0918-maximum-sum-circular-subarray) |
 | [1143-longest-common-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/1143-longest-common-subsequence) |
@@ -356,4 +359,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/1143-longest-common-subsequence) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0300-longest-increasing-subsequence](https://github.com/joyson-david7/leetcodeproblems/tree/master/0300-longest-increasing-subsequence) |
 <!---LeetCode Topics End-->
